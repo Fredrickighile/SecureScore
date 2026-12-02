@@ -753,9 +753,8 @@ After witnessing several Canadian SMBs shut down following ransomware attacks, I
 ### Connect
 
 - Email: fredrick.ighile.dev@gmail.com
-- LinkedIn: [Your LinkedIn URL]
-- GitHub: [Your GitHub URL]
-- Portfolio: [Your Portfolio URL]
+- LinkedIn: [[Your LinkedIn URL]](https://www.linkedin.com/in/fredrickighile/)
+
 
 ---
 
